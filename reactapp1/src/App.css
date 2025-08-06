@@ -1,0 +1,161 @@
+/* body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #2980b9, #6dd5fa);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  color: white;
+  width: 300px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding-left: 15px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background-color: #333;
+}
+
+.forgot-link {
+  margin-top: 10px;
+}
+
+.forgot-link a {
+  color: #ddd;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.error {
+  color: #ff6666;
+  font-size: 13px;
+  margin-top: 5px;
+} */
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #5fe864, #f3adb5);
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 300px;
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+  color: #ff6f61;
+}
+
+.login-form input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 2px solid #ff6f61;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-form input:focus {
+  border-color: #ff3e3e;
+}
+
+.login-form button {
+  width: 100%;
+  background: #ff6f61;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background: #ff3e3e;
+}
+
+.photo-upload {
+  margin-bottom: 20px;
+}
+
+.placeholder {
+  width: 100px;
+  height: 100px;
+  background: #f0f0f0;
+  border: 2px dashed #6a53de;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: #16e3b3;
+  margin: auto;
+}
+
+.preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  cursor: pointer;
+}
